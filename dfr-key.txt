@@ -1,0 +1,12 @@
+# Data Fidelity Register of the Meister Lab, Institute of Cell Biology, University of Bern
+# Published by the lab, outside the register, so that a reader can check that the
+# key signing https://www.meister.izb.unibe.ch/dfr/release.json speaks for the lab.
+# One line per key the lab accepts. A new line is added when the key changes;
+# the commit history of this file is the record of when.
+
+register: https://www.meister.izb.unibe.ch/dfr
+operator: Der Apparat (derappar.at), on behalf of the Meister Lab
+public_key: https://derappar.at/apparat-public-key.pem
+verifier: https://github.com/data-fidelity-register/verifier
+
+v=dfr1; key=sha256:8dbe7759bd594f3ec18d8e4285402a19bc946cd0d2b0946f7eaa1324758c80f5; algorithm=EC_SIGN_P256_SHA256; accepted=2026-12-19
